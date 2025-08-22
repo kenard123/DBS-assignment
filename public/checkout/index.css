@@ -1,0 +1,91 @@
+section {
+    height: unset;
+    margin-bottom: 20;
+}
+
+.cart-summary-main {
+    border: 1px solid black;
+    padding: 20;
+}
+
+.value {
+    font-weight: bold;
+}
+
+.cart-totals-card, .discount-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #fdfdfd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.discount-card h3, .discount-card h4 {
+  margin-top: 0;
+  color: #333;
+}
+
+.discount-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+
+.discount-row.total {
+  border-top: 1px solid #ccc;
+  margin-top: 10px;
+  padding-top: 8px;
+  font-size: 1.1em;
+}
+
+.applied-discounts {
+  background-color: #e8f5e9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.applied-discounts ul {
+  margin: 5px 0 0 15px;
+}
+
+/* Shipping section */
+.shipping-section {
+  background-color: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.shipping-section label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.shipping-section select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* Place order button */
+#place-order-button {
+  background-color: #44bd32;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.2s ease;
+}
+
+#place-order-button:hover {
+  opacity: 0.9;
+}

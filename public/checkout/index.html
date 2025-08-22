@@ -1,0 +1,41 @@
+<html>
+  <head>
+    <title>Checkout</title>
+    <link href="/main.css" rel="stylesheet" />
+    <link href="/main.css" rel="stylesheet" />
+    <link href="/index.css" rel="stylesheet" />
+    <link href="./index.css" rel="stylesheet" />
+    <script src="../auth.js" defer></script>
+    <script src="../header.js" defer></script>
+    <script src="./index.js" type="text/javascript"></script>
+  </head>
+
+  <body>
+    <div id="header-container"></div>
+    <section style="height: auto">
+      <div>
+        <h1>This is the main page for you to implement checkout</h1>
+      </div>
+    </section>
+    <section>
+      <h1>Checkout Page</h1>
+      <div class="cart-summary-main">
+        <div id="cart-summary"></div>
+        <div id="discount-summary"></div>
+      </div>
+      <br>
+
+  <!-- Shipping options -->
+  <div class="shipping-section">
+    <label for="shipping-method">Choose Shipping Method:</label>
+    <select id="shipping-method">
+      <option value="pickup">Pickup (Free)</option>
+      <option value="standard">Standard Shipping ($3)</option>
+      <option value="express">Express Shipping ($8)</option>
+    </select>
+  </div>
+  <br>
+  <button id="place-order-button">Place Order</button>
+</section>
+  </body>
+</html>

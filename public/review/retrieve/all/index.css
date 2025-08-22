@@ -1,0 +1,74 @@
+table {
+    margin: 0 auto;
+}
+
+#review-container {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	padding: 1rem;
+	max-width: 800px;
+	margin: auto;
+}
+
+.review-row {
+	border: 1px solid #ddd;
+	border-radius: 12px;
+	padding: 1rem 1.5rem;
+	background-color: #f9f9f9;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+	transition: box-shadow 0.3s ease;
+}
+
+.review-row:hover {
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.review-row h3 {
+	margin-top: 0;
+	color: #333;
+}
+
+.review-row p {
+	color: #555;
+	width: 100%;                  
+    max-width: 600px;            
+    white-space: normal;         
+    word-break: break-word;      
+    overflow-wrap: break-word;   
+}
+
+.review-row .rating-stars {
+	color: #f5a623;
+}
+
+.review-row button {
+	margin-right: 0.5rem;
+	padding: 0.5rem 1rem;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+.review-row .update-button {
+	background-color: #4CAF50;
+	color: white;
+}
+
+.review-row .delete-button {
+	background-color: #f44336;
+	color: white;
+}
+
+.review-row .update-button:hover {
+    background-color: #357a37;
+    transform: scale(1.01);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.review-row .delete-button:hover {
+    background-color: #bc2f25;
+    transform: scale(1.01);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}

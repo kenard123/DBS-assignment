@@ -1,0 +1,87 @@
+<html>
+
+<head>
+    <title>Dashboard Management</title>
+    <link href="/main.css" rel="stylesheet" />
+    <link href="./index.css" rel="stylesheet" />
+    <script src="./index.js" type="text/javascript" defer></script>
+    <script src="../../authAdmin.js" defer></script>
+    <script src="../../headerAdmin.js" defer></script>
+</head>
+
+<body>
+    <div id="admin-header-container"></div>
+
+    <section>
+        <h1>Product Discount Management</h1>
+        <br>
+
+        <!-- Existing Discounts Table -->
+        <h2>All Product Discounts</h2>
+        <table border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Type</th>
+                    <th>Trigger Type</th>
+                    <th>Trigger Value</th>
+                    <th>Discount Type</th>
+                    <th>Discount Value</th>
+                    <th>Product ID</th>
+                    <th>Product Type</th>
+                    <th>Active</th> <!-- Shows true/false -->
+                    <th>Actions</th> <!-- On/Off & Delete buttons -->
+                </tr>
+            </thead>
+
+            <tbody id="discount-list">
+                <!-- JS will populate rows here -->
+            </tbody>
+        </table>
+        <br>
+        <hr><br>
+
+        <!-- Create New Discount Form -->
+<h2>Create New Discount</h2>
+<form id="create-discount-form">
+    <label>Type: <input type="text" name="type" value="product" readonly></label><br>
+
+    <label>Trigger Type:
+        <select name="triggerType" id="triggerType" required>
+            <option value="product_qty">Product Quantity</option>
+            <option value="cart_total">Cart Total</option>
+            <option value="product_type">Product Type</option>
+        </select>
+    </label><br>
+
+    <label id="triggerValueLabel">Trigger Value: <input type="number" step="0.01" name="triggerValue" required></label><br>
+
+    <label>Discount Value (%): <input type="number" step="0.01" name="discountValue" max="100" required></label><br>
+
+    <label id="productIdLabel">Product ID: <input type="number" name="productId"></label><br>
+
+    <label id="productTypeLabel">Product Type:
+        <select name="productType">
+            <option value="">--Select Type--</option>
+            <option value="Glassware">Glassware</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Groceries">Groceries</option>
+            <option value="Footwear">Footwear</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Furniture">Furniture</option>
+            <option value="Kitchenware">Kitchenware</option>
+            <option value="Bags">Bags</option>
+            <option value="Home Goods">Home Goods</option>
+            <option value="Home Decor">Home Decor</option>
+            <option value="Toys">Toys</option>
+        </select>
+    </label><br>
+
+    <button type="submit">Create Discount</button>
+</form>
+
+    </section>
+
+</body>
+
+</html>
